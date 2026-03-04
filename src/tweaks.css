@@ -83,3 +83,24 @@ input[type="checkbox"]:checked::after {
 .view-header-title-container {
 	-webkit-app-region: drag;
 }
+
+/* More space in source view  */
+.markdown-rendered :is(h1, h2, h3, h4, h5, h6) {
+	margin-bottom: 20px !important;
+}
+
+.markdown-source-view.mod-cm6 .cm-content > .HyperMD-header {
+	padding-bottom: 29px !important;
+	margin-bottom: 0px !important;
+}
+
+.markdown-source-view.mod-cm6 .HyperMD-header {
+	line-height: 1.2 !important;
+}
+
+/* Makes the inline title bigger  */
+.inline-title {
+	font-size: 40px !important;
+	margin-bottom: 10px !important;
+	line-height: 1.2;
+}
