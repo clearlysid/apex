@@ -46,6 +46,11 @@ body {
 	--text-muted: #707070;
 }
 
+/* Keep Markdown panes opaque to avoid compositor flashes while scrolling */
+.theme-dark .workspace-leaf-content[data-type="markdown"] {
+	background-color: #111111;
+}
+
 .theme-dark.is-fullscreen {
 	--background-primary: #111111;
 }
